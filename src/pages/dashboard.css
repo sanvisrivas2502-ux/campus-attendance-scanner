@@ -1,0 +1,600 @@
+/* ---------- Google Font ---------- */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ---------- Global ---------- */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#F5F7FC;
+}
+
+/* ---------- Dashboard ---------- */
+
+.dashboard{
+
+    min-height:100vh;
+
+    padding:30px;
+
+    background:#F5F7FC;
+
+}
+
+/* ---------- Header ---------- */
+
+.dashboard-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    animation:fadeUp .6s ease forwards;
+
+    margin-bottom:40px;
+
+}
+
+.greeting{
+
+    color:#355CDE;
+
+    font-weight:600;
+
+    margin-bottom:5px;
+
+    letter-spacing:.3px;
+
+}
+
+.dashboard-header h1{
+
+    color:#1F2937;
+
+    font-size:32px;
+
+    margin-bottom:4px;
+
+}
+
+.dashboard-header span{
+
+    color:#6B7280;
+
+    font-size:15px;
+
+}
+.header-left{
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+}
+
+.profile-icon{
+    width:56px;
+    height:56px;
+    border-radius:50%;
+    background:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:30px;
+    color:#3f5efb;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    cursor:pointer;
+    transition:.3s;
+}
+
+.profile-icon:hover{
+    transform:translateY(-3px);
+    box-shadow:0 12px 25px rgba(63,94,251,.2);
+}
+/* ---------- Scan Card ---------- */
+
+.scan-card{
+
+    margin-top:35px;
+
+    padding:28px;
+
+    border-radius:22px;
+
+    color:white;
+
+    background:linear-gradient(
+        135deg,
+        #355CDE,
+        #4F73E8,
+        #355CDE
+    );
+
+    background-size:200% 200%;
+
+    box-shadow:0 15px 35px rgba(53,92,222,.25);
+
+    transition:.35s ease;
+
+    animation:
+        fadeUp .8s ease forwards,
+        gradientMove 8s ease infinite;
+
+}
+
+.scan-card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 20px 40px rgba(53,92,222,.35);
+
+}
+
+.scan-card h2{
+
+    font-size:28px;
+
+    margin-bottom:12px;
+
+}
+
+.scan-card p{
+
+    line-height:1.6;
+
+    opacity:.95;
+
+    margin-bottom:25px;
+
+}
+
+/* ---------- Scan Button ---------- */
+
+.scan-btn{
+
+    background:white;
+
+    color:#355CDE;
+
+    border:none;
+
+    padding:13px 28px;
+
+    border-radius:12px;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s ease;
+
+}
+
+.scan-btn:hover{
+
+    background:#EEF2FF;
+
+    transform:translateY(-2px);
+
+}
+
+.scan-btn:active{
+
+    transform:scale(.96);
+
+}
+
+/* ---------- Section ---------- */
+
+.overview{
+
+    margin-top:40px;
+
+    animation:fadeUp 1s ease forwards;
+
+}
+.overview-heading{
+
+    margin-bottom:20px;
+
+}
+
+.overview-heading h2{
+
+    color:#1F2937;
+
+    font-size:24px;
+
+    margin-bottom:6px;
+
+}
+
+.overview-heading p{
+
+    color:#6B7280;
+
+    font-size:14px;
+
+    line-height:1.5;
+
+}
+.overview h2{
+
+    color:#1F2937;
+
+    font-size:24px;
+
+    margin-bottom:20px;
+
+}
+
+/* ---------- Stats Grid ---------- */
+
+.stats-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:18px;
+
+}
+
+/* ---------- Individual Stat Card ---------- */
+
+.stat-card{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:22px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.06);
+
+    transition:.3s ease;
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 12px 28px rgba(0,0,0,.12);
+
+}
+
+.stat-card h3{
+
+    color:#355CDE;
+
+    font-size:30px;
+
+    margin-bottom:8px;
+
+}
+
+.stat-card p{
+
+    color:#6B7280;
+
+    font-size:15px;
+
+}
+/* ===========================
+   Quick Actions
+=========================== */
+
+.quick-actions{
+
+    margin-top:35px;
+
+}
+
+.quick-actions h2{
+
+    color:#13204F;
+
+    margin-bottom:18px;
+
+}
+
+.action-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:18px;
+
+}
+
+.action-card{
+
+    background:white;
+
+    border-radius:22px;
+
+    padding:24px;
+
+    cursor:pointer;
+
+    text-align:center;
+
+    transition:.3s;
+
+    box-shadow:0 8px 18px rgba(0,0,0,.08);
+
+    border:1px solid transparent;
+
+}
+
+.action-card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 12px 24px rgba(0,0,0,.12);
+
+    border-color:#355CDE;
+
+}
+
+.action-icon{
+
+    width:60px;
+
+    height:60px;
+
+    margin:0 auto 15px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#EEF2FF;
+
+    color:#355CDE;
+
+    font-size:28px;
+
+}
+
+.action-card h3{
+
+    color:#13204F;
+
+    margin-bottom:8px;
+
+}
+
+.action-card p{
+
+    color:#64748B;
+
+    font-size:14px;
+
+}
+
+
+
+/* ---------- Recent Activity ---------- */
+
+.activity{
+
+    margin-top:40px;
+
+    animation:fadeUp 1.2s ease forwards;
+
+}
+
+.activity h2{
+
+    margin-bottom:18px;
+
+    color:#1F2937;
+
+}
+
+.activity-card{
+
+    background:white;
+
+    padding:22px;
+
+    border-radius:18px;
+
+    margin-bottom:14px;
+
+    box-shadow:0 8px 18px rgba(0,0,0,.06);
+
+    transition:.3s;
+
+}
+.activity-card strong{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    color:#13204F;
+
+}
+
+.activity-card p{
+
+    color:#64748B;
+
+    line-height:1.6;
+
+    font-size:14px;
+
+}
+
+.activity-card:hover{
+
+    transform:translateX(5px);
+
+}
+
+/* ---------- Bottom Navigation ---------- */
+
+.bottom-nav{
+
+    position:fixed;
+
+    bottom:18px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:90%;
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:15px;
+
+    display:flex;
+
+    justify-content:space-around;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+}
+
+.bottom-nav svg{
+
+    font-size:24px;
+
+    color:#6B7280;
+
+    cursor:pointer;
+
+    transition:.3s ease;
+
+}
+
+.bottom-nav svg:hover{
+
+    color:#355CDE;
+
+    transform:scale(1.18);
+
+}
+
+/* ---------- Animations ---------- */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(25px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes gradientMove{
+
+    0%{
+
+        background-position:left;
+
+    }
+
+    50%{
+
+        background-position:right;
+
+    }
+
+    100%{
+
+        background-position:left;
+
+    }
+
+}
+
+/* ---------- Responsive ---------- */
+
+@media(max-width:600px){
+
+    .dashboard{
+
+        padding:20px;
+
+    }
+
+    .dashboard-header h1{
+
+        font-size:28px;
+
+    }
+
+    .scan-card{
+
+        padding:22px;
+
+    }
+
+    .scan-card h2{
+
+        font-size:24px;
+
+    }
+
+    .stats-grid{
+
+        gap:15px;
+
+    }
+
+}
+/* Greeting Icon */
+
+.sun-icon{
+
+    margin-right:8px;
+
+    font-size:18px;
+
+    vertical-align:middle;
+
+    color:#F59E0B;
+
+}
+
+/* Scan Icon */
+
+.scan-icon{
+
+    font-size:42px;
+
+    margin-bottom:15px;
+
+}

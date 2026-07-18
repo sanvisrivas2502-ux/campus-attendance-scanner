@@ -1,0 +1,329 @@
+/* ===========================
+   Login Background
+=========================== */
+
+.login-container{
+
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(
+        180deg,
+        #13204F 0%,
+        #3563EB 100%
+    );
+
+    animation:fadeIn .8s ease;
+}
+
+/* ===========================
+   Login Card
+=========================== */
+
+.login-card{
+
+    width:380px;
+
+    background:white;
+
+    border-radius:28px;
+
+    padding:40px;
+
+    display:flex;
+    flex-direction:column;
+
+    gap:18px;
+
+    box-shadow:
+        0 20px 45px rgba(0,0,0,.15);
+
+    animation:slideUp .8s ease;
+}
+
+/* ===========================
+   Logo Circle
+=========================== */
+
+.logo{
+
+    width:90px;
+    height:90px;
+
+    background:#3563EB;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    margin:0 auto 8px;
+
+}
+
+/* ===========================
+   Camera Icon
+=========================== */
+
+.logo-icon{
+
+    color:white;
+
+    font-size:40px;
+
+    position:relative;
+
+    top:10px;
+}
+
+/* ===========================
+   Heading
+=========================== */
+
+.login-card h1{
+
+    text-align:center;
+
+    font-size:34px;
+
+    color:#1E293B;
+
+    font-weight:700;
+
+}
+
+/* ===========================
+   Subtitle
+=========================== */
+
+.subtitle{
+
+    text-align:center;
+
+    color:#64748B;
+
+    font-size:15px;
+
+    margin-bottom:12px;
+
+}
+
+/* ===========================
+   Input Box
+=========================== */
+
+.input-box{
+
+    display:flex;
+
+    align-items:center;
+
+    background:#F8FAFC;
+
+    border:1px solid #E2E8F0;
+
+    border-radius:14px;
+
+    padding:14px 16px;
+
+    transition:.3s;
+
+}
+
+/* Hover */
+
+.input-box:hover{
+
+    border-color:#3563EB;
+
+}
+
+/* Focus */
+
+.input-box:focus-within{
+
+    border-color:#3563EB;
+
+    box-shadow:
+        0 0 0 4px rgba(53,99,235,.15);
+
+}
+
+/* ===========================
+   Input Icons
+=========================== */
+
+.input-icon{
+
+    color:#3563EB;
+
+    font-size:20px;
+
+    margin-right:12px;
+
+}
+
+.eye{
+
+    color:#94A3B8;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.eye:hover{
+
+    color:#3563EB;
+
+}
+
+/* ===========================
+   Inputs
+=========================== */
+
+.input-box input{
+
+    flex:1;
+
+    border:none;
+
+    background:transparent;
+
+    outline:none;
+
+    font-size:15px;
+
+}
+
+/* Placeholder */
+
+.input-box input::placeholder{
+
+    color:#94A3B8;
+
+}
+
+/* ===========================
+   Forgot Password
+=========================== */
+
+.forgot{
+
+    text-align:right;
+
+    color:#3563EB;
+
+    font-size:14px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.forgot:hover{
+
+    color:#1D4ED8;
+
+}
+
+/* ===========================
+   Login Button
+=========================== */
+
+.login-card button{
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:#3563EB;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+/* Hover */
+
+.login-card button:hover{
+
+    background:#1D4ED8;
+
+    transform:translateY(-2px);
+
+    box-shadow:
+
+        0 12px 24px rgba(53,99,235,.35);
+
+}
+
+/* Click */
+
+.login-card button:active{
+
+    transform:scale(.98);
+
+}
+
+/* ===========================
+   Fade Animation
+=========================== */
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+    }
+
+    to{
+
+        opacity:1;
+
+    }
+
+}
+
+/* ===========================
+   Slide Animation
+=========================== */
+
+@keyframes slideUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
